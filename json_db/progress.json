@@ -6,29 +6,5 @@
     "chapter_id": "ch-001",
     "completed": true,
     "updated_at": "2025-12-14T07:55:17.879219+00:00"
-  },
-  {
-    "id": "progress-a6e36a8c",
-    "user_id": "user-demo-001",
-    "course_id": "course-e8613d09",
-    "chapter_id": "ch-ba5a14b1",
-    "completed": true,
-    "updated_at": "2025-12-14T10:43:57.604295+00:00"
-  },
-  {
-    "id": "progress-ef2c7022",
-    "user_id": "user-demo-001",
-    "course_id": "course-001",
-    "chapter_id": "ch-002",
-    "completed": true,
-    "updated_at": "2025-12-14T10:56:05.190447+00:00"
-  },
-  {
-    "id": "progress-5487fec4",
-    "user_id": "user-demo-001",
-    "course_id": "course-001",
-    "chapter_id": "ch-003",
-    "completed": true,
-    "updated_at": "2025-12-14T10:56:07.900714+00:00"
   }
 ]
