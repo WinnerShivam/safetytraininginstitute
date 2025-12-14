@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ch-001",
+    "course_id": "course-001",
+    "title": "Introduction to Web Development",
+    "video_url": "https://www.youtube.com/embed/UB1O30fR-EE",
+    "order": 1,
+    "duration": "15:30"
+  },
+  {
+    "id": "ch-002",
+    "course_id": "course-001",
+    "title": "HTML Fundamentals",
+    "video_url": "https://www.youtube.com/watch?v=qz0aGYrrlhU",
+    "order": 2,
+    "duration": "22:45"
+  },
+  {
+    "id": "ch-003",
+    "course_id": "course-001",
+    "title": "CSS Styling Basics",
+    "video_url": "https://www.youtube.com/watch?v=yfoY53QXEnI",
+    "order": 3,
+    "duration": "18:20"
+  },
+  {
+    "id": "ch-008",
+    "course_id": "course-003",
+    "title": "Design Principles",
+    "video_url": "https://www.youtube.com/watch?v=YaqoJPMQt3Y",
+    "order": 1,
+    "duration": "17:55"
+  },
+  {
+    "id": "ch-009",
+    "course_id": "course-003",
+    "title": "Figma Basics",
+    "video_url": "https://www.youtube.com/watch?v=FTFaQWZBqQ8",
+    "order": 2,
+    "duration": "30:20"
+  },
+  {
+    "id": "ch-ba5a14b1",
+    "course_id": "course-e8613d09",
+    "title": "Blogger Theme Development Tutorial 1",
+    "video_url": "https://www.youtube.com/embed/JatHFg9NMAg",
+    "order": 1,
+    "duration": "02:44"
+  },
+  {
+    "id": "ch-071b19db",
+    "course_id": "course-003",
+    "title": "Chapter 2",
+    "video_url": "#",
+    "order": 1,
+    "duration": "20"
+  }
+]

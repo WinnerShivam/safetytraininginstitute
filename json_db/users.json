@@ -1,0 +1,26 @@
+[
+  {
+    "id": "user-demo-001",
+    "email": "demo@example.com",
+    "password": "$2b$12$q34N4ppf.ogfWKWsn1b7huFfdxnbBkru8EXmDVwnhNVoqN9LqxZcO",
+    "name": "Demo User",
+    "role": "user",
+    "created_at": "2025-12-12T17:11:20.973653+00:00"
+  },
+  {
+    "id": "admin-001",
+    "email": "admin@example.com",
+    "password": "$2b$12$xP20BNwUn4oHEFgxkKH9J.EGalUi9popn/fK3KFSU3SoT6gEC3J0O",
+    "name": "Admin User",
+    "role": "admin",
+    "created_at": "2025-12-12T17:11:21.198782+00:00"
+  },
+  {
+    "id": "user-5bea8743",
+    "email": "wd@example.com",
+    "password": "$2b$12$e/5t0aUnQWFJGWYubTlHl.DqhTD/7gbDHY7bn1j9EwDvMCvsRko4m",
+    "name": "Website Developer's",
+    "role": "user",
+    "created_at": "2025-12-14T08:01:38.761975+00:00"
+  }
+]

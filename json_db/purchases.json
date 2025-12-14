@@ -1,0 +1,22 @@
+[
+  {
+    "id": "purchase-001",
+    "user_id": "user-demo-001",
+    "course_id": "course-001",
+    "amount": 2999,
+    "razorpay_order_id": "demo_order_001",
+    "razorpay_payment_id": "demo_payment_001",
+    "status": "completed",
+    "purchased_at": "2025-12-12T17:11:21.199446+00:00"
+  },
+  {
+    "id": "purchase-b36ba055",
+    "user_id": "user-demo-001",
+    "course_id": "course-e8613d09",
+    "amount": 1,
+    "razorpay_order_id": "order_RrNIgCi5td4plO",
+    "razorpay_payment_id": "pay_RrNKtajL2W6Fod",
+    "status": "completed",
+    "purchased_at": "2025-12-14T05:26:05.147926+00:00"
+  }
+]

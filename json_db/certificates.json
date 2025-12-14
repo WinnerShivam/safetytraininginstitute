@@ -1,0 +1,18 @@
+[
+  {
+    "id": "CERT-42DC6765BFCF",
+    "user_id": "user-demo-001",
+    "user_name": "Demo User",
+    "course_id": "course-e8613d09",
+    "course_title": "Blogger Template",
+    "issued_at": "2025-12-14T10:43:57.747236+00:00"
+  },
+  {
+    "id": "CERT-CE16E5AEE4EF",
+    "user_id": "user-demo-001",
+    "user_name": "Demo User",
+    "course_id": "course-001",
+    "course_title": "Complete Web Development Bootcamp",
+    "issued_at": "2025-12-14T10:56:07.956746+00:00"
+  }
+]
